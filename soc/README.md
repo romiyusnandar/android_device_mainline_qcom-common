@@ -44,6 +44,12 @@
 ### sm7750
 - Qualcomm Dragonwing Q8 Q-7790 `cq7790m` `cq7790s`
 
+### sm8250
+- Qualcomm Snapdragon 865 `sm8250`
+- Qualcomm Snapdragon 865+ `sm8250-ab`
+- Qualcomm Snapdragon 870 `sm8250-ac`
+- Qualcomm Robotics RB5 `qrb5165`
+
 ### sm8550
 - Qualcomm Snapdragon 8 Gen 2 `qcs8550`
 
