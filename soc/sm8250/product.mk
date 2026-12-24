@@ -12,7 +12,7 @@ endif
 # DSP
 PRODUCT_PACKAGES += \
     hexagonrpcd_adsp_rootpd_phony \
-    hexagonrpcd_adsp_sensorspd_phony
+    hexagonrpcd_sdsp_phony
 
 # Graphics (Mesa)
 ifeq ($(TARGET_GRAPHICS),mesa)
