@@ -1,4 +1,4 @@
-service vendor.tqftpserv /vendor/bin/tqftpserv
+service vendor.tqftpserv /vendor/bin/tqftpserv -i 3
     class core
     user root
     group system
